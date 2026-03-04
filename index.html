@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="shortcut icon" href="wc.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ignite UI for WebComponents App</title>
+  </head>
+  <body class="ig-typography ig-scroll">
+    <div style="max-width: 600px; padding: 24px; margin: auto; display: flex; flex-direction: column; align-items: center; gap: 24px">
+      <igc-legend id="legend"></igc-legend>
+
+      <igc-data-chart id="chart" width="100%" height="400px" is-horizontal-zoom-enabled="true" is-vertical-zoom-enabled="true">
+        <igc-category-x-axis name="xAxis" label="Label"></igc-category-x-axis>
+        <igc-numeric-y-axis name="yAxis" minimum-value="0" maximum-value="10"></igc-numeric-y-axis>
+        <igc-column-series name="series1" title="Value1" x-axis-name="xAxis" y-axis-name="yAxis" value-member-path="Value1"> </igc-column-series>
+        <igc-column-series name="series2" title="Value2" x-axis-name="xAxis" y-axis-name="yAxis" value-member-path="Value2"> </igc-column-series>
+        <igc-column-series name="series3" title="Value3" x-axis-name="xAxis" y-axis-name="yAxis" value-member-path="Value3"> </igc-column-series>
+      </igc-data-chart>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
